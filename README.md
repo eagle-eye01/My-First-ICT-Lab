@@ -14,3 +14,5 @@ To improve my Technical skills.
 
 **Course:**\
 Application of ICT Lab
+
+**All Rights Reserved**
